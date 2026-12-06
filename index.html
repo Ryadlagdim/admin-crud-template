@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Ledgerline · admin CRUD template</title><link rel="icon" href="data:,"><link rel="stylesheet" href="styles.css"></head>
+<body><div class="shell"><aside><h1>Ledger<span>line</span></h1><p>Admin CRUD template</p><ul><li class="on">Team members</li><li>Reports</li><li>Settings</li></ul></aside>
+<main><div class="top"><h2>Team members</h2><div><button class="btn" id="csv" type="button">Export CSV</button> <button class="btn" id="reset" type="button">Reset demo data</button></div></div>
+<p class="note">No login is built in. Data stays in this browser's localStorage and anyone with the page can edit it. Put real authentication and authorization on a server before using this for real data.</p>
+<div class="stats" id="stats" aria-label="Summary"></div>
+<div class="panel" id="crud"></div></main></div>
+<script src="store.js"></script><script src="crud.js"></script><script src="app.js"></script></body></html>
